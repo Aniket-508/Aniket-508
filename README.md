@@ -26,9 +26,9 @@ BDFL [@shadcn-labs](https://www.shadcn-labs.com) · Tinkerer [@motionvideohq](ht
 - 🎁 [Awesome OSS Perks](https://github.com/Aniket-508/awesome-oss-perks): CLI + site aggregating free credit and license programs for OSS maintainers. `25 ★`
 - 🩺 [Vercel Doctor](https://github.com/Aniket-508/vercel-doctor): Coding-agent skill that diagnoses and fixes bill-inflating patterns on Vercel/Next.js projects. `72 ★`
 - ⚓️ [Better OG](https://github.com/Aniket-508/better-og) - Better Open Graph image toolkit. `11 ★`
-- ▲ [Soubi](https://github.com/tarkaworks/soubi) - Next.js for agent plugins. `8 ★`
-- 🥞 [Foldocs](https://github.com/tarkaworks/foldocs) - Beautiful & flexible docs framework based on Foldkit and Effect. `22 ★`
-- 🏮 [Ngxdocs](https://github.com/tarkaworks/ngxdocs) - Beautiful & flexible docs framework based on AnalogJS and AngularJS. `1 ★`
+- ▲ [Soubi](https://github.com/Aniket-508/soubi) - Next.js for agent plugins. `8 ★`
+- 🥞 [Effectpress](https://github.com/Aniket-508/foldocs) - Beautiful & flexible Effect docs framework. `22 ★`
+- 🏮 [Ngxdocs](https://github.com/Aniket-508/ngxdocs) - Beautiful & flexible Angular docs framework. `1 ★`
 
 ### Apps
 - 🐦 [Twitter Followers Video](https://github.com/Aniket-508/twitter-followers-video): Generate animated videos to celebrate and share your Twitter/X follower milestones. `8 ★`
