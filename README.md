@@ -27,7 +27,7 @@ BDFL [@shadcn-labs](https://www.shadcn-labs.com) · Tinkerer [@motionvideohq](ht
 - 🩺 [Vercel Doctor](https://github.com/Aniket-508/vercel-doctor): Coding-agent skill that diagnoses and fixes bill-inflating patterns on Vercel/Next.js projects. `72 ★`
 - ⚓️ [Better OG](https://github.com/Aniket-508/better-og) - Better Open Graph image toolkit. `11 ★`
 - ▲ [Soubi](https://github.com/Aniket-508/soubi) - Next.js for agent plugins. `8 ★`
-- 🥞 [Effectpress](https://github.com/Aniket-508/foldocs) - Beautiful & flexible Effect docs framework. `22 ★`
+- 🥞 [Effectpress](https://github.com/Aniket-508/effectpress) - Beautiful & flexible Effect docs framework. `22 ★`
 - 🏮 [Ngxdocs](https://github.com/Aniket-508/ngxdocs) - Beautiful & flexible Angular docs framework. `1 ★`
 
 ### Apps
