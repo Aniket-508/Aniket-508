@@ -44,6 +44,7 @@ BDFL [@shadcn-labs](https://www.shadcn-labs.com) · Building [@motionvideohq](ht
 - [Monid for Paseo](https://github.com/Aniket-508/monid-paseo-plugin): Quotes, spend guard, and model comparison for coding agents inside Paseo. [![Star Monid for Paseo on GitHub](https://img.shields.io/github/stars/Aniket-508/monid-paseo-plugin?style=social&label=Star)](https://github.com/Aniket-508/monid-paseo-plugin)
 - [Monid for Orca](https://github.com/Aniket-508/monid-orca-plugin): Quotes, spend guard, and model comparison for coding agents inside Orca. [![Star Monid for Orca on GitHub](https://img.shields.io/github/stars/Aniket-508/monid-orca-plugin?style=social&label=Star)](https://github.com/Aniket-508/monid-orca-plugin)
 - [Monid for OpenCode](https://github.com/Aniket-508/monid-opencode-plugin): Quotes, spend guard, and model comparison for coding agents inside OpenCode Desktop. [![Star Monid for OpenCode on GitHub](https://img.shields.io/github/stars/Aniket-508/monid-opencode-plugin?style=social&label=Star)](https://github.com/Aniket-508/monid-opencode-plugin)
+- [Monid for bb](https://github.com/Aniket-508/monid-bb-plugin): Quotes, spend guard, and model comparison for coding agents inside bb. [![Star Monid for bb on GitHub](https://img.shields.io/github/stars/Aniket-508/monid-bb-plugin?style=social&label=Star)](https://github.com/Aniket-508/monid-bb-plugin)
 
 ### Apps
 
