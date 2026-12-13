@@ -20,14 +20,8 @@ BDFL [@shadcn-labs](https://www.shadcn-labs.com) · Building [@motionvideohq](ht
 - [shadcn-effect](https://github.com/shadcn-labs/shadcn-effect): shadcn/ui port for Effect UI. [![Star shadcn-effect on GitHub](https://img.shields.io/github/stars/shadcn-labs/shadcn-effect?style=social&label=Star)](https://github.com/shadcn-labs/shadcn-effect)
 - [mcpcn](https://github.com/shadcn-labs/mcpcn): ChatGPT/Claude/MCP app UI components for React, built on Base UI. [![Star mcpcn on GitHub](https://img.shields.io/github/stars/shadcn-labs/mcpcn?style=social&label=Star)](https://github.com/shadcn-labs/mcpcn)
 - [pdfcn](https://github.com/shadcn-labs/pdfcn): PDF components for React, built on Takumi and Forme. [![Star pdfcn on GitHub](https://img.shields.io/github/stars/shadcn-labs/pdfcn?style=social&label=Star)](https://github.com/shadcn-labs/pdfcn)
-- [editorcn](https://github.com/shadcn-labs/editorcn): rich text editor components for React, built on Tiptap. [![Star editorcn on GitHub](https://img.shields.io/github/stars/shadcn-labs/editorcn?style=social&label=Star)](https://github.com/shadcn-labs/editorcn)
 - [shadercn](https://github.com/shadcn-labs/shadercn): shader components for React, built on vgpu and TypeGPU. [![Star shadercn on GitHub](https://img.shields.io/github/stars/shadcn-labs/shadercn?style=social&label=Star)](https://github.com/shadcn-labs/shadercn)
-- [mdxcn](https://github.com/shadcn-labs/mdxcn): ASCII-framed diagram components for MDX, built on Motion. [![Star mdxcn on GitHub](https://img.shields.io/github/stars/shadcn-labs/mdxcn?style=social&label=Star)](https://github.com/shadcn-labs/mdxcn)
-- [snapcn](https://github.com/shadcn-labs/snapcn): video components for React, built on Remotion. [![Star snapcn on GitHub](https://img.shields.io/github/stars/shadcn-labs/snapcn?style=social&label=Star)](https://github.com/shadcn-labs/snapcn)
-- [sensory-ui](https://github.com/shadcn-labs/sensory-ui): sound-enabled components for React, built on the Web Audio API. [![Star sensory-ui on GitHub](https://img.shields.io/github/stars/shadcn-labs/sensory-ui?style=social&label=Star)](https://github.com/shadcn-labs/sensory-ui)
-- [pinui](https://github.com/shadcn-labs/pin-ui): Pinterest designs rebuilt as animated React components with Motion. [![Star pinui on GitHub](https://img.shields.io/github/stars/shadcn-labs/pin-ui?style=social&label=Star)](https://github.com/shadcn-labs/pin-ui)
 - [transition-kit](https://github.com/shadcn-labs/transition-kit): UI transition components for React, built on the View Transitions API. [![Star transition-kit on GitHub](https://img.shields.io/github/stars/shadcn-labs/transition-kit?style=social&label=Star)](https://github.com/shadcn-labs/transition-kit)
-- [evil-buttons](https://github.com/shadcn-labs/evil-buttons): animated React buttons with a mischievous twist, built on Motion. [![Star evil-buttons on GitHub](https://img.shields.io/github/stars/shadcn-labs/evil-buttons?style=social&label=Star)](https://github.com/shadcn-labs/evil-buttons)
 
 ### Developer Tooling
 
@@ -48,7 +42,6 @@ BDFL [@shadcn-labs](https://www.shadcn-labs.com) · Building [@motionvideohq](ht
 
 ### Apps
 
-- [form-builder](https://github.com/shadcn-labs/form-builder): drag-and-drop form builder for shadcn/ui. [![Star form-builder on GitHub](https://img.shields.io/github/stars/shadcn-labs/form-builder?style=social&label=Star)](https://github.com/shadcn-labs/form-builder)
 - [Twitter Followers Video](https://github.com/Aniket-508/twitter-followers-video): Generate animated videos to celebrate and share your Twitter/X follower milestones. [![Star Twitter Followers Video on GitHub](https://img.shields.io/github/stars/Aniket-508/twitter-followers-video?style=social&label=Star)](https://github.com/Aniket-508/twitter-followers-video)
 
 ---
