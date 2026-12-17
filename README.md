@@ -29,7 +29,6 @@ BDFL [@shadcn-labs](https://www.shadcn-labs.com) · Building [@motionvideohq](ht
 - [Vercel Doctor](https://github.com/Aniket-508/vercel-doctor): Coding-agent skill that diagnoses and fixes bill-inflating patterns on Vercel/Next.js projects. [![Star Vercel Doctor on GitHub](https://img.shields.io/github/stars/Aniket-508/vercel-doctor?style=social&label=Star)](https://github.com/Aniket-508/vercel-doctor)
 - [Better OG](https://github.com/Aniket-508/better-og) - Better Open Graph image toolkit. [![Star Better OG on GitHub](https://img.shields.io/github/stars/Aniket-508/better-og?style=social&label=Star)](https://github.com/Aniket-508/better-og)
 - [Effectpress](https://github.com/Aniket-508/effectpress) - Beautiful & flexible Effect docs framework. [![Star Effectpress on GitHub](https://img.shields.io/github/stars/Aniket-508/effectpress?style=social&label=Star)](https://github.com/Aniket-508/effectpress)
-- [Ngxdocs](https://github.com/Aniket-508/ngxdocs) - Beautiful & flexible Angular docs framework. [![Star Ngxdocs on GitHub](https://img.shields.io/github/stars/Aniket-508/ngxdocs?style=social&label=Star)](https://github.com/Aniket-508/ngxdocs)
 
 ### Agent Tooling
 
